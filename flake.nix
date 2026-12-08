@@ -25,7 +25,7 @@
   in {
     nixosConfigurations.framework = nixpkgs.lib.nixosSystem {
       inherit system;
-      # specialArgs makes `inputs` and `username` available to every module.
+
       specialArgs = {inherit inputs username;};
       modules = [
         ./hardware/framework-13-pro/default.nix
@@ -33,8 +33,5 @@
         home-manager.nixosModules.home-manager
       ];
     };
-
-    # `nix fmt` formats the whole repo.
-    formatter.${system} = nixpkgs.legacyPackages.${system}.alejandra;
   };
 }
