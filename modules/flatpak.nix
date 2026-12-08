@@ -35,7 +35,7 @@
     # App ID = last part of the Flathub URL (flathub.org/apps/com.spotify.Client)
     # or the "Application ID" column of `flatpak search <name>`.
     packages = [
-      "com.spotify.Client"
+      # "com.spotify.Client"
       "app.zen_browser.zen"
       "md.obsidian.Obsidian"
       "com.discordapp.Discord"

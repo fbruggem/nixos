@@ -44,6 +44,7 @@
     nodejs
     nil # nix language server
     busybox
+    spotify
 
     # C / systems programming
     man-pages
