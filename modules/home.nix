@@ -6,7 +6,7 @@
     extraSpecialArgs = {inherit username;};
 
     users.${username} = {
-      home.stateVersion = "26.05";
+      home.stateVersion = "26.11";
 
       # Dotfiles. Paths are relative to THIS file (modules/), hence ../dotfiles.
       home.file = {
