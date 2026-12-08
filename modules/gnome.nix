@@ -91,7 +91,7 @@
             natural-scroll = true;
           };
           "org/gnome/desktop/peripherals/touchpad" = {
-            tap-to-click = true;
+            tap-to-click = false;
           };
           "org/gnome/desktop/interface" = {
             scaling-factor = pkgs.lib.gvariant.mkUint32 1;
