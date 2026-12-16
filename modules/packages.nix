@@ -26,13 +26,16 @@
   environment.systemPackages = with pkgs; [
     # Apps
     ghostty
-    tmux
-    fstl
+    spotify
+
+    # CLI
+    zellij
     btop
     eza
     bat
     fd
     fzf
+
     # Editor + CLI
     neovim
     fzf
@@ -40,9 +43,10 @@
     xclip
     tree-sitter
     nodejs
+
+    # Nix
     nil # nix language server
-    busybox
-    spotify
+    alejandra
 
     # C / systems programming
     man-pages
@@ -51,9 +55,5 @@
     clang-tools # clangd
     cargo
     gdb
-
-    claude-code
-    bundletool
-    alejandra
   ];
 }
