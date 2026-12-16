@@ -23,13 +23,8 @@
   virtualisation.virtualbox.host.enable = true;
   users.extraGroups.vboxusers.members = ["fbruggem"];
 
-  virtualisation.libvirtd.enable = true;
-  programs.virt-manager.enable = true; # also provides virt-install
-  users.users.fbruggem.extraGroups = ["libvirtd"];
-
   environment.systemPackages = with pkgs; [
     # Apps
-    virt-viewer
     ghostty
     lmstudio
     tmux
