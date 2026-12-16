@@ -26,9 +26,7 @@
   environment.systemPackages = with pkgs; [
     # Apps
     ghostty
-    lmstudio
     tmux
-    kicad
     fstl
     btop
     eza
