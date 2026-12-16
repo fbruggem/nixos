@@ -51,7 +51,7 @@
             favorite-apps = pkgs.lib.gvariant.mkEmptyArray pkgs.lib.gvariant.type.string;
           };
           "org/gnome/shell/keybindings" = {
-            "show-screenshot-ui" = ["<Super>s"];
+            "show-screenshot-ui" = ["<Super><Shift>s"];
           };
           "org/gnome/desktop/background" = {
             "picture-uri" = "file://${../dotfiles/wallpaper.jpg}";
