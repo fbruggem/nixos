@@ -12,32 +12,4 @@ if command -v direnv >/dev/null; then
   eval "$(direnv hook bash)"
 fi
 
-# Quickly scaffold a Rust dev environment.
-#   rust-init           # in the current folder
-#   rust-init myproj    # create ./myproj and init there
-# Drops a fenix devshell (flake.nix) + .cargo/config.toml + .envrc, creates the
-# crate with the project's own toolchain, and enables direnv.
-rust-init() {
-  local name="${1:-}"
-  if [ -n "$name" ]; then
-    mkdir -p "$name" && cd "$name" || return 1
-  fi
-
-  if [ -e flake.nix ]; then
-    echo "flake.nix already exists here — skipping template init."
-  else
-    nix flake init -t "$HOME/nixos#rust" || return 1
-  fi
-
-  if [ ! -f Cargo.toml ]; then
-    nix develop --command cargo init . || return 1
-  fi
-
-  direnv allow 2>/dev/null || true
-  echo
-  echo "Rust env ready in $(pwd)."
-  echo "  channel / targets -> flake.nix (EDIT PER PROJECT block)"
-  echo "  build target      -> .cargo/config.toml"
-}
-
 export PS1="\W> "
