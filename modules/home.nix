@@ -11,6 +11,7 @@
       # Dotfiles. Paths are relative to THIS file (modules/), hence ../dotfiles.
       home.file = {
         ".config/tmux/tmux.conf".source = ../dotfiles/tmux.conf;
+        ".config/zellij/config.kdl".source = ../dotfiles/zellij;
         ".config/ghostty/config".source = ../dotfiles/ghostty;
         ".bashrc".source = ../dotfiles/bashrc;
         ".bash_profile".source = ../dotfiles/bash_profile;
