@@ -2,10 +2,7 @@ theme "mine"
 default_layout "compact-80"
 
 ui {
-    pane_frames {
-        rounded_corners true
-        hide_session_name true
-    }
+    pane_frames true
 }
 
 show_startup_tips false
