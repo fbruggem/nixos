@@ -49,6 +49,7 @@
     alejandra
 
     # C / systems programming
+    claude-code
     man-pages
     man-pages-posix
     clang
