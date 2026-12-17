@@ -1,9 +1,7 @@
 theme "mine"
 default_layout "compact-80"
 
-ui {
-    pane_frames true
-}
+pane_frames false
 
 show_startup_tips false
 
