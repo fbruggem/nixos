@@ -1,5 +1,4 @@
-theme_dark  "catppuccin-mocha"
-theme_light "catppuccin-latte"
+theme "mine"
 
 default_layout "compact"
 
