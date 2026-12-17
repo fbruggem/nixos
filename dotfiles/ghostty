@@ -4,7 +4,7 @@ keybind = ctrl+,=unbind
 keybind = ctrl+shift+.=unbind
 keybind = ctrl+shift+,=unbind
 fullscreen = true
-command = zellij
+command = zellij attach --create main
 
 # Grey with soft pastel rainbow accents. Background is #1c1c1c.
 background = #1c1c1c
