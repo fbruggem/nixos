@@ -5,3 +5,29 @@ keybind = ctrl+shift+.=unbind
 keybind = ctrl+shift+,=unbind
 fullscreen = true
 command = zellij
+
+# Grey with soft pastel rainbow accents. Background is #1c1c1c.
+background = #1c1c1c
+foreground = #d4d4d4
+cursor-color = #ededed
+cursor-text = #1c1c1c
+selection-background = #3a3a3a
+selection-foreground = #ededed
+
+# 0-7 normal, 8-15 bright
+palette = 0=#303030
+palette = 1=#eba5a5
+palette = 2=#b6d6a6
+palette = 3=#e8dba2
+palette = 4=#a9c2e8
+palette = 5=#c9b3e6
+palette = 6=#a6d6d0
+palette = 7=#b8b8b8
+palette = 8=#7a7a7a
+palette = 9=#f5c0c0
+palette = 10=#cce6c0
+palette = 11=#f2e8c0
+palette = 12=#c4d6f2
+palette = 13=#dccbf0
+palette = 14=#c2e6e1
+palette = 15=#ededed

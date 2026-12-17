@@ -1,142 +1,23 @@
-// Black-and-white Zellij theme.
-// Put in ~/.config/zellij/themes/ (dotfiles/zellij/themes/) and set `theme "mine"` in config.kdl.
-// Selected things are inverted (black on white); the only grey is for unfocused
-// frames and dimmed hints, so you can still tell which pane has focus.
-// Change "#666666" to "#ffffff" for pure black and white.
-
+// Grey + pastel rainbow, matching the Ghostty theme "mine".
+// Greys:   #1c1c1c bg · #303030 / #3d3d3d fills · #4d4d4d hover · #555555 quiet frames · #7a7a7a dim · #d4d4d4 text · #ededed bright
+// Accents: red #eba5a5 · orange #efc39e · yellow #e8dba2 · green #b6d6a6 · cyan #a6d6d0 · blue #a9c2e8 · violet #c9b3e6
 themes {
     mine {
-        text_unselected {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        text_selected {
-            base "#000000"
-            background "#ffffff"
-            emphasis_0 "#000000"
-            emphasis_1 "#000000"
-            emphasis_2 "#000000"
-            emphasis_3 "#000000"
-        }
-        ribbon_unselected {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        ribbon_selected {
-            base "#000000"
-            background "#ffffff"
-            emphasis_0 "#000000"
-            emphasis_1 "#000000"
-            emphasis_2 "#000000"
-            emphasis_3 "#000000"
-        }
-        ribbon_hover {
-            base "#000000"
-            background "#666666"
-            emphasis_0 "#000000"
-            emphasis_1 "#000000"
-            emphasis_2 "#000000"
-            emphasis_3 "#000000"
-        }
-        table_title {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        table_cell_unselected {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        table_cell_selected {
-            base "#000000"
-            background "#ffffff"
-            emphasis_0 "#000000"
-            emphasis_1 "#000000"
-            emphasis_2 "#000000"
-            emphasis_3 "#000000"
-        }
-        list_unselected {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        list_selected {
-            base "#000000"
-            background "#ffffff"
-            emphasis_0 "#000000"
-            emphasis_1 "#000000"
-            emphasis_2 "#000000"
-            emphasis_3 "#000000"
-        }
-        frame_unselected {
-            base "#666666"
-            background "#000000"
-            emphasis_0 "#666666"
-            emphasis_1 "#666666"
-            emphasis_2 "#666666"
-            emphasis_3 "#666666"
-        }
-        frame_selected {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        frame_highlight {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        exit_code_success {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        exit_code_error {
-            base "#ffffff"
-            background "#000000"
-            emphasis_0 "#ffffff"
-            emphasis_1 "#ffffff"
-            emphasis_2 "#ffffff"
-            emphasis_3 "#ffffff"
-        }
-        multiplayer_user_colors {
-            player_1 "#ffffff"
-            player_2 "#666666"
-            player_3 "#ffffff"
-            player_4 "#666666"
-            player_5 "#ffffff"
-            player_6 "#666666"
-            player_7 "#ffffff"
-            player_8 "#666666"
-            player_9 "#ffffff"
-            player_10 "#666666"
-        }
+        text_unselected       { base "#d4d4d4"; background "#1c1c1c"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        text_selected         { base "#ededed"; background "#3d3d3d"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        ribbon_unselected     { base "#d4d4d4"; background "#3d3d3d"; emphasis_0 "#eba5a5"; emphasis_1 "#a6d6d0"; emphasis_2 "#a9c2e8"; emphasis_3 "#c9b3e6"; }
+        ribbon_selected       { base "#1c1c1c"; background "#a9c2e8"; emphasis_0 "#1c1c1c"; emphasis_1 "#1c1c1c"; emphasis_2 "#1c1c1c"; emphasis_3 "#1c1c1c"; }
+        ribbon_hover          { base "#ededed"; background "#4d4d4d"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        table_title           { base "#a9c2e8"; background "#1c1c1c"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        table_cell_unselected { base "#d4d4d4"; background "#1c1c1c"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        table_cell_selected   { base "#ededed"; background "#303030"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        list_unselected       { base "#d4d4d4"; background "#1c1c1c"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        list_selected         { base "#ededed"; background "#303030"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        frame_unselected      { base "#555555"; background "#1c1c1c"; emphasis_0 "#7a7a7a"; emphasis_1 "#7a7a7a"; emphasis_2 "#7a7a7a"; emphasis_3 "#7a7a7a"; }
+        frame_selected        { base "#a9c2e8"; background "#1c1c1c"; emphasis_0 "#efc39e"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        frame_highlight       { base "#efc39e"; background "#1c1c1c"; emphasis_0 "#eba5a5"; emphasis_1 "#a6d6d0"; emphasis_2 "#b6d6a6"; emphasis_3 "#c9b3e6"; }
+        exit_code_success     { base "#b6d6a6"; background "#1c1c1c"; emphasis_0 "#b6d6a6"; emphasis_1 "#b6d6a6"; emphasis_2 "#b6d6a6"; emphasis_3 "#b6d6a6"; }
+        exit_code_error       { base "#eba5a5"; background "#1c1c1c"; emphasis_0 "#eba5a5"; emphasis_1 "#eba5a5"; emphasis_2 "#eba5a5"; emphasis_3 "#eba5a5"; }
+        multiplayer_user_colors { player_1 "#eba5a5"; player_2 "#efc39e"; player_3 "#e8dba2"; player_4 "#b6d6a6"; player_5 "#a6d6d0"; player_6 "#a9c2e8"; player_7 "#c9b3e6"; player_8 "#f5c0c0"; player_9 "#c2e6e1"; player_10 "#dccbf0"; }
     }
 }
