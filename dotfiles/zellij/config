@@ -9,3 +9,32 @@ ui {
 }
 
 show_startup_tips false
+
+// Copied from Zellij's default config; only compact-bar has a new line (tooltip).
+// Changes here need a Zellij restart.
+plugins {
+    tab-bar location="zellij:bars" {
+        role "tab-bar"
+    }
+    status-bar location="zellij:bars" {
+        role "status-bar"
+    }
+    strider location="zellij:strider"
+    compact-bar location="zellij:bars" {
+        role "compact-bar"
+        tooltip "F1"
+    }
+    session-manager location="zellij:session-manager"
+    welcome-screen location="zellij:session-manager" {
+        welcome_screen true
+    }
+    filepicker location="zellij:strider" {
+        cwd "/"
+    }
+    configuration location="zellij:configuration"
+    plugin-manager location="zellij:plugin-manager"
+    about location="zellij:about"
+    devtools location="zellij:devtools"
+    context-menu location="zellij:context-menu"
+    prompt location="zellij:prompt"
+}
