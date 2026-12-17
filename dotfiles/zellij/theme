@@ -1,9 +1,142 @@
+// Black-and-white Zellij theme.
+// Put in ~/.config/zellij/themes/ (dotfiles/zellij/themes/) and set `theme "mine"` in config.kdl.
+// Selected things are inverted (black on white); the only grey is for unfocused
+// frames and dimmed hints, so you can still tell which pane has focus.
+// Change "#666666" to "#ffffff" for pure black and white.
+
 themes {
     mine {
-        frame_selected    { base "#89b4fa"; background 0; emphasis_0 "#fab387"; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
-        frame_highlight   { base "#fab387"; background 0; emphasis_0 0; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
-        ribbon_selected   { base "#1e1e2e"; background "#a6e3a1"; emphasis_0 "#f38ba8"; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
-        ribbon_unselected { base "#1e1e2e"; background "#cdd6f4"; emphasis_0 "#f38ba8"; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
-        // …and the rest of the components
+        text_unselected {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        text_selected {
+            base "#000000"
+            background "#ffffff"
+            emphasis_0 "#000000"
+            emphasis_1 "#000000"
+            emphasis_2 "#000000"
+            emphasis_3 "#000000"
+        }
+        ribbon_unselected {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        ribbon_selected {
+            base "#000000"
+            background "#ffffff"
+            emphasis_0 "#000000"
+            emphasis_1 "#000000"
+            emphasis_2 "#000000"
+            emphasis_3 "#000000"
+        }
+        ribbon_hover {
+            base "#000000"
+            background "#666666"
+            emphasis_0 "#000000"
+            emphasis_1 "#000000"
+            emphasis_2 "#000000"
+            emphasis_3 "#000000"
+        }
+        table_title {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        table_cell_unselected {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        table_cell_selected {
+            base "#000000"
+            background "#ffffff"
+            emphasis_0 "#000000"
+            emphasis_1 "#000000"
+            emphasis_2 "#000000"
+            emphasis_3 "#000000"
+        }
+        list_unselected {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        list_selected {
+            base "#000000"
+            background "#ffffff"
+            emphasis_0 "#000000"
+            emphasis_1 "#000000"
+            emphasis_2 "#000000"
+            emphasis_3 "#000000"
+        }
+        frame_unselected {
+            base "#666666"
+            background "#000000"
+            emphasis_0 "#666666"
+            emphasis_1 "#666666"
+            emphasis_2 "#666666"
+            emphasis_3 "#666666"
+        }
+        frame_selected {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        frame_highlight {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        exit_code_success {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        exit_code_error {
+            base "#ffffff"
+            background "#000000"
+            emphasis_0 "#ffffff"
+            emphasis_1 "#ffffff"
+            emphasis_2 "#ffffff"
+            emphasis_3 "#ffffff"
+        }
+        multiplayer_user_colors {
+            player_1 "#ffffff"
+            player_2 "#666666"
+            player_3 "#ffffff"
+            player_4 "#666666"
+            player_5 "#ffffff"
+            player_6 "#666666"
+            player_7 "#ffffff"
+            player_8 "#666666"
+            player_9 "#ffffff"
+            player_10 "#666666"
+        }
     }
 }

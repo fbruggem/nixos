@@ -1,0 +1,16 @@
+layout {
+    pane
+    pane size=1 borderless=true {
+        plugin location="compact-bar"
+    }
+
+    swap_floating_layout name="big" {
+        floating_panes max_panes=5 {
+            pane { x "10%"; y "10%"; width "80%"; height "80%"; }
+            pane { x "12%"; y "12%"; width "80%"; height "80%"; }
+            pane { x "14%"; y "14%"; width "80%"; height "80%"; }
+            pane { x "16%"; y "16%"; width "80%"; height "80%"; }
+            pane { x "18%"; y "18%"; width "80%"; height "80%"; }
+        }
+    }
+}

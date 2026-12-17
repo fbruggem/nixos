@@ -13,6 +13,7 @@
         ".config/tmux/tmux.conf".source = ../dotfiles/tmux.conf;
         ".config/zellij/config.kdl".source = ../dotfiles/zellij/config;
         ".config/zellij/themes/mine.kdl".source = ../dotfiles/zellij/theme;
+        ".config/zellij/layouts/compact-80.kdl".source = ../dotfiles/zellij/layout;
         ".config/ghostty/config".source = ../dotfiles/ghostty;
         ".bashrc".source = ../dotfiles/bashrc;
         ".bash_profile".source = ../dotfiles/bash_profile;
