@@ -4,10 +4,7 @@ theme_light "catppuccin-latte"
 default_layout "compact"
 
 ui {
-    pane_frames {
-        rounded_corners true
-        hide_session_name true
-    }
+    pane_frames false
 }
 
 show_startup_tips false
