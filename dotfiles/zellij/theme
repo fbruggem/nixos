@@ -1,0 +1,9 @@
+themes {
+    mine {
+        frame_selected    { base "#89b4fa"; background 0; emphasis_0 "#fab387"; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
+        frame_highlight   { base "#fab387"; background 0; emphasis_0 0; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
+        ribbon_selected   { base "#1e1e2e"; background "#a6e3a1"; emphasis_0 "#f38ba8"; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
+        ribbon_unselected { base "#1e1e2e"; background "#cdd6f4"; emphasis_0 "#f38ba8"; emphasis_1 0; emphasis_2 0; emphasis_3 0; }
+        // …and the rest of the components
+    }
+}
